@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="01_BuildAndLink/01_BuildAndLink.vcxproj" Id="4a12af2c-0b1d-4d56-8b93-ae763980aefb" />
+  <Project Path="02_PointerAndReference/02_PointerAndReference.vcxproj" Id="b1049d70-7964-460d-ba11-ad9cd3a0fec1" />
+  <Project Path="03_StackAndHeap/03_StackAndHeap.vcxproj" Id="57083bd0-d6f5-4434-979b-06d1f4e96c8c" />
+  <Project Path="String/String.vcxproj" Id="ab5d9bab-e17c-4b65-a7a1-c5da066a6b9f" />
+</Solution>
