@@ -1,7 +1,7 @@
 #include "Vector2.h"
 #include <iostream>
 
-// Vector2를 std::cout << 에서 출력 가능하도록 연산자 오버로딩.
+// Vector2를 std::cout << 에서 출력 가능하도록 연산자 오버로딩. 코드에 작성 이유를 생각해보자.
 std::ostream& operator<<(std::ostream& os, const Vector2& vector)
 {
 	os << "(" << vector.x << ", " << vector.y << ")";

@@ -8,5 +8,6 @@
   <Project Path="03_StackAndHeap/03_StackAndHeap.vcxproj" Id="57083bd0-d6f5-4434-979b-06d1f4e96c8c" />
   <Project Path="05_ClassAndObject/05_ClassAndObject.vcxproj" Id="a0dcec88-4e98-4a32-95a7-6c131ecfb0ac" />
   <Project Path="06_OperatorOverloading/06_OperatorOverloading.vcxproj" Id="7a5d70a4-28cb-40ef-9662-b2f66a6293a7" />
+  <Project Path="07__Example/07__Example.vcxproj" Id="48283218-8ffe-4bfc-a3fb-c1a70a6ec8a5" />
   <Project Path="String/String.vcxproj" Id="ab5d9bab-e17c-4b65-a7a1-c5da066a6b9f" />
 </Solution>
