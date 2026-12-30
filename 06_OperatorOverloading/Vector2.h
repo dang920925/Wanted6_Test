@@ -35,3 +35,8 @@ public:
 	//float& operator[](int index);
 };
 
+//비멤버 함수로 연산자 오버로딩. 인라인은 안쓰는데, 우선 급하게 수업진도 빠르게 나가기 위해서 씀.
+inline Vector2 operator* (float scalar, const Vector2& vector)
+{
+	return Vector2(vector.x * scalar, vector.y * scalar);
+}
