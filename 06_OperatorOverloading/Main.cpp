@@ -1,0 +1,23 @@
+#include "Vector2.h"
+#include <iostream>
+
+// Vector2를 std::cout << 에서 출력 가능하도록 연산자 오버로딩.
+std::ostream& operator<<(std::ostream& os, const Vector2& vector)
+{
+	os << "(" << vector.x << ", " << vector.y << ")";
+	return os;
+}
+
+//main함수만 예외로 자동으로 리턴을 해주기때문에 이렇게 써도 된다. 생략이 가능하다.
+int main()
+{
+
+	Vector2 a(1.0f, 2.0f);
+	Vector2 b(3.0f, 4.0f);
+
+	Vector2 c = a + b; //<- 가능하려면 연산자 오버로딩이 가능해야함. 왜? 찾아봐야함. a.operator+(b)랑 같음.
+
+	std::cout << c << "\n";
+
+	return 0; //잘못된 종료에 관한 것에 대해서 하기 위한 리턴으로 생각하면 됨. 이걸로 오류메세지 파악.
+}
