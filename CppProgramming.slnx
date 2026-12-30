@@ -3,6 +3,7 @@
     <Platform Name="x64" />
   </Configurations>
   <Project Path="01_BuildAndLink/01_BuildAndLink.vcxproj" Id="4a12af2c-0b1d-4d56-8b93-ae763980aefb" />
+  <Project Path="01_ExampleFileSeperate/01_ExampleFileSeperate.vcxproj" Id="d05f30f9-936e-4838-88d5-9c42d405fcd7" />
   <Project Path="01_ExampleQuestion/01_ExampleQuestion.vcxproj" Id="8e45240b-6b42-496c-8cc9-0f71f4fa538e" />
   <Project Path="02_PointerAndReference/02_PointerAndReference.vcxproj" Id="b1049d70-7964-460d-ba11-ad9cd3a0fec1" />
   <Project Path="03_StackAndHeap/03_StackAndHeap.vcxproj" Id="57083bd0-d6f5-4434-979b-06d1f4e96c8c" />

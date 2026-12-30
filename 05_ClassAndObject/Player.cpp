@@ -1,4 +1,5 @@
 ﻿#include "Player.h"
+#include "Player.h"
 #include <iostream>
 //Player::Player(const std::string& name, int level)
 Player::Player(const char* name,  int level)
@@ -12,6 +13,11 @@ Player::Player(const char* name,  int level)
 	this->name = const_cast<char*>(name);
 	// 출력.
 	std::cout << name << "생성 \n";
+}
+
+Player::Player(const std::string& name) {
+	:name (name)
+{
 }
 
 Player::~Player()
